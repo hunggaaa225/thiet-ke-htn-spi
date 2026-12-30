@@ -12,6 +12,10 @@ PC ── USB-UART ── MicroBlaze ── AXI4-Lite ──┬── spim_ip (T
 
 Mỗi khung truyền 8 bit, bit cao trước, theo SPI Mode 0 (CPOL = 0, CPHA = 0). Slave lấy mẫu ở cạnh lên của SCLK khi CS_n ở mức thấp. Hệ thống truyền một chiều qua MOSI. Với clock 100 MHz và HALF_PERIOD bằng 50, SCLK danh định là 1 MHz.
 
+## Báo cáo đề tài 40
+
+[Bản nộp PDF, 20 trang](Nguy%E1%BB%85n%20V%C4%83n%20H%C3%B9ng_DT070121.pdf) · [Mã nguồn LaTeX và hình ảnh](Bao_cao_De_tai_40_DT070121_Ban_nop_LaTeX.zip)
+
 ## Cấu trúc dự án
 
 | Thành phần | Nội dung |
