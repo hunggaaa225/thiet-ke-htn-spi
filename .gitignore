@@ -12,10 +12,12 @@
 /SPI_DEMO/.analytics
 /SPI_DEMO/.metadata/
 /SPI_DEMO/RemoteSystemsTempFiles/
-/SPI_DEMO/design_1_wrapper/
-/SPI_DEMO/SPI_demo_system/
-/SPI_DEMO/SPI_demo/*
-!/SPI_DEMO/SPI_demo/src/
+/SPI_DEMO/design_1_wrapper/logs/
+/SPI_DEMO/design_1_wrapper/tempdsa/
+/SPI_DEMO/design_1_wrapper/microblaze_0/**/*
+!/SPI_DEMO/design_1_wrapper/microblaze_0/**/
+!/SPI_DEMO/design_1_wrapper/microblaze_0/**/system.mss
+/SPI_DEMO/SPI_demo*/_ide/
 /SPI_DEMO/SPI_DEMO.gen/**
 !/SPI_DEMO/SPI_DEMO.gen/**/
 !/SPI_DEMO/SPI_DEMO.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd

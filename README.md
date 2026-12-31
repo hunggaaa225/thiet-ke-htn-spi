@@ -42,7 +42,19 @@ Ngắt nguồn trước khi đấu dây. Dùng số chân Pmod trong [spi_pmod.x
 
 Hai IP cùng dùng một bo mạch nên chỉ cần ba dây tín hiệu. Để trống chân nguồn và chân MISO.
 
-### 2. Nạp bằng Vitis
+### 2. Mở dự án Vitis 2022.2 có sẵn
+
+Trong workspace mới, chọn **File → Import → General → Existing Projects into Workspace**. Chọn thư mục [SPI_DEMO](SPI_DEMO/) làm thư mục gốc, bật tìm dự án lồng nhau nếu cần và nhập cả ba dự án.
+
+| Dự án | Vai trò |
+|---|---|
+| [design_1_wrapper](SPI_DEMO/design_1_wrapper/) | Platform MicroBlaze, tệp XSA, bitstream và cấu hình BSP standalone |
+| [SPI_demo_system](SPI_DEMO/SPI_demo_system/) | Liên kết ứng dụng với platform |
+| [SPI_demo](SPI_DEMO/SPI_demo/) | Ứng dụng điều khiển SPI qua UART |
+
+Build **design_1_wrapper** trước để tạo BSP và tệp XPFM. Cấu hình gốc lưu đường dẫn tuyệt đối `C:/Vitis_IDE/SPI_DEMO`. Nếu Vitis báo thiếu platform, chọn lại tệp `design_1_wrapper/export/design_1_wrapper/design_1_wrapper.xpfm` vừa tạo trong cấu hình dự án hệ thống. Sau đó build **SPI_demo_system** và thực hiện bước 4–5 bên dưới.
+
+### 3. Tạo lại ứng dụng từ XSA nếu cần và nạp lên bo mạch
 
 1. Kết nối USB. Tạo workspace Vitis mới và tạo Platform Project từ [design_1_wrapper_vitis.xsa](SPI_DEMO/design_1_wrapper_vitis.xsa). Tệp này đã chứa bitstream.
 2. Chọn bộ xử lý `microblaze_0`, hệ điều hành `standalone` và build platform. Kiểm tra stdin và stdout của BSP dùng `axi_uartlite_0`.
